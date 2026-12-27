@@ -1,67 +1,387 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://robot-kostya.ru/</loc></url>
-<url><loc>https://robot-kostya.ru/press/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/ira/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/ivan/</loc></url>
-<url><loc>https://robot-kostya.ru/en/</loc></url>
-<url><loc>https://robot-kostya.ru/en/press/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/ira/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/ivan/</loc></url>
-<url><loc>https://robot-kostya.ru/simulator.html</loc></url>
-<url><loc>https://robot-kostya.ru/simulator-en.html</loc></url>
-<url><loc>https://robot-kostya.ru/creators/kostya/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/nina/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/trigorin/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/glazastiki/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/crickets/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/gulls/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/chekhov/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/umanskaya/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/matvienko/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/piskov/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/papasov/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/ros/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/yakovlev/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/luskin/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/lositsky/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/bobko/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/rodionova/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/kulishkin/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/zhitina/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/golubev/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/sluzhiteleva/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/zender/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/levina/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/konstantin/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/anastasia/</loc></url>
-<url><loc>https://robot-kostya.ru/creators/zadorozhnaya/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/kostya/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/nina/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/trigorin/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/glazastiki/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/crickets/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/gulls/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/chekhov/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/umanskaya/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/matvienko/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/piskov/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/papasov/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/ros/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/yakovlev/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/luskin/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/lositsky/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/bobko/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/rodionova/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/kulishkin/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/zhitina/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/golubev/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/sluzhiteleva/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/zender/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/levina/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/konstantin/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/anastasia/</loc></url>
-<url><loc>https://robot-kostya.ru/en/creators/zadorozhnaya/</loc></url>
+<?xml version='1.0' encoding='UTF-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://robot-kostya.ru/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/press/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/press/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/press/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/press/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/simulator.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/simulator.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/simulator-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/simulator.html"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/kostya/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/kostya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/kostya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/kostya/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/nina/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/nina/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/nina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/nina/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/trigorin/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/trigorin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/trigorin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/trigorin/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/glazastiki/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/glazastiki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/glazastiki/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/glazastiki/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/crickets/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/crickets/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/crickets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/crickets/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/gulls/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/gulls/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/gulls/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/gulls/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/chekhov/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/chekhov/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/chekhov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/chekhov/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/ivan/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/ivan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/ivan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/ivan/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/ira/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/ira/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/ira/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/ira/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/umanskaya/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/umanskaya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/umanskaya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/umanskaya/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/matvienko/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/matvienko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/matvienko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/matvienko/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/piskov/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/piskov/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/piskov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/piskov/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/papasov/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/papasov/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/papasov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/papasov/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/ros/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/ros/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/ros/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/ros/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/yakovlev/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/yakovlev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/yakovlev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/yakovlev/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/luskin/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/luskin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/luskin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/luskin/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/lositsky/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/lositsky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/lositsky/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/lositsky/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/bobko/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/bobko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/bobko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/bobko/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/rodionova/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/rodionova/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/rodionova/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/rodionova/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/kulishkin/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/kulishkin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/kulishkin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/kulishkin/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/zhitina/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/zhitina/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/zhitina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/zhitina/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/golubev/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/golubev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/golubev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/golubev/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/sluzhiteleva/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/sluzhiteleva/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/sluzhiteleva/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/sluzhiteleva/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/zender/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/zender/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/zender/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/zender/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/levina/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/levina/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/levina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/levina/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/konstantin/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/konstantin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/konstantin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/konstantin/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/anastasia/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/anastasia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/anastasia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/anastasia/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/creators/zadorozhnaya/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/zadorozhnaya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/zadorozhnaya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/zadorozhnaya/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/press/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/press/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/press/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/press/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/simulator-en.html</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/simulator.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/simulator-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/simulator.html"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/kostya/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/kostya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/kostya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/kostya/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/nina/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/nina/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/nina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/nina/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/trigorin/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/trigorin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/trigorin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/trigorin/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/glazastiki/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/glazastiki/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/glazastiki/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/glazastiki/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/crickets/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/crickets/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/crickets/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/crickets/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/gulls/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/gulls/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/gulls/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/gulls/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/chekhov/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/chekhov/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/chekhov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/chekhov/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/ivan/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/ivan/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/ivan/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/ivan/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/ira/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/ira/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/ira/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/ira/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/umanskaya/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/umanskaya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/umanskaya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/umanskaya/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/matvienko/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/matvienko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/matvienko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/matvienko/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/piskov/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/piskov/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/piskov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/piskov/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/papasov/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/papasov/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/papasov/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/papasov/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/ros/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/ros/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/ros/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/ros/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/yakovlev/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/yakovlev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/yakovlev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/yakovlev/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/luskin/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/luskin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/luskin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/luskin/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/lositsky/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/lositsky/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/lositsky/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/lositsky/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/bobko/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/bobko/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/bobko/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/bobko/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/rodionova/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/rodionova/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/rodionova/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/rodionova/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/kulishkin/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/kulishkin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/kulishkin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/kulishkin/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/zhitina/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/zhitina/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/zhitina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/zhitina/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/golubev/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/golubev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/golubev/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/golubev/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/sluzhiteleva/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/sluzhiteleva/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/sluzhiteleva/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/sluzhiteleva/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/zender/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/zender/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/zender/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/zender/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/levina/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/levina/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/levina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/levina/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/konstantin/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/konstantin/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/konstantin/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/konstantin/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/anastasia/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/anastasia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/anastasia/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/anastasia/"/>
+  </url>
+  <url>
+    <loc>https://robot-kostya.ru/en/creators/zadorozhnaya/</loc>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/creators/zadorozhnaya/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/creators/zadorozhnaya/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/creators/zadorozhnaya/"/>
+  </url>
 </urlset>
