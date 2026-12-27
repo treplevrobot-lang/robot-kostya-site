@@ -1,160 +1,153 @@
 <!doctype html>
-<html lang="ru">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#191814">
-  
-  
-  
-  
-  <title>Робот Костя — интерактивный театр по «Чайке» Чехова</title>
-  
-  <link rel="icon" href="./character-icon.webp" type="image/webp">
-  <script src="./entry.js"></script>
-  <link rel="stylesheet" href="./landing.css?v=20261220-credit"><script defer src="./masthead.js?v=20261220-menu"></script><script defer src="./visits.js?v=1"></script>
-  <link rel="stylesheet" href="./edition.css">
-<link rel="canonical" href="https://robot-kostya.ru/">
-<link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/">
-<link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/">
-<link rel="alternate" hreflang="x-default" href="https://robot-kostya.ru/">
-<meta name="description" content="Как промышленный робот сыграл Треплева в «Чайке» Чехова. Репетиции с Костей, история спектакля, афиша и публикации о создателях.">
-<meta property="og:title" content="Робот Костя — интерактивный театр по «Чайке» Чехова">
-<meta property="og:description" content="Как промышленный робот сыграл Треплева в «Чайке» Чехова. Репетиции с Костей, история спектакля, афиша и публикации о создателях.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://robot-kostya.ru/">
-<meta property="og:locale" content="ru_RU">
-<meta property="og:image" content="https://robot-kostya.ru/character.webp">
-<style>
-#chekhov{scroll-margin-top:88px;margin:0 0 clamp(20px,3.4vw,40px);border-top:1px solid var(--line);padding:clamp(20px,3vw,34px) 0 0;display:grid;grid-template-columns:minmax(0,1.28fr) minmax(0,1fr);gap:18px 38px;align-items:center}
-#chekhov blockquote{margin:0 0 10px;color:var(--text);font:normal clamp(24px,2.55vw,35px)/1.19 Georgia,"Times New Roman",serif;letter-spacing:-.023em;text-wrap:balance}
-#chekhov .signature{font:400 13px/1.45 Manrope,Arial,sans-serif;color:var(--muted)}
-#chekhov .remark{font-size:16px;line-height:1.5;max-width:36em;margin:0;color:var(--text)}
-#chekhov .reader-links{display:flex;gap:3px 19px;align-items:center;flex-wrap:wrap;margin-top:10px}
-#chekhov a{color:var(--accent);display:inline-flex;align-items:center;min-height:38px;font:700 14px/1.35 Manrope,Arial,sans-serif;text-decoration-line:underline;text-underline-offset:5px;text-decoration-color:var(--line)}
-#chekhov a:hover,#chekhov a:focus-visible{text-decoration-color:currentColor}
-#chekhov a:first-child{padding:10px 15px;background:var(--accent);color:var(--dark-ink);border-radius:60px;text-decoration:none}
-#chekhov a:first-child:hover{background:var(--text)}
-@media(max-width:780px){#chekhov{grid-template-columns:1fr;gap:14px}#chekhov .reader-links{gap:4px 15px}#chekhov a{font-size:14px}#chekhov .remark{font-size:15px}}
-</style></head>
-<body class="kostya">
-  <header class="frame masthead">
-    <a class="brand" href="./">Робот Костя</a>
-    <nav class="nav" aria-label="Разделы сайта">
-      <a href="#scenes">Сцены</a>
-      <a href="#history">О спектакле</a>
-      <a href="./press/">Пресса</a>
-    <a href="./creators/">Создатели</a><a class="locale" href="./en/" hreflang="en" lang="en">EN</a></nav>
-  </header>
-  <main class="frame">
-    <figure class="hero">
-      <div class="hero-art"><img class="hero-image" src="./character.webp" width="1260" height="840" alt="Жёлтый промышленный манипулятор держит ромашку"></div>
-      <div class="hero-content">
-        <p class="kicker">По «Чайке» А. П. Чехова</p>
-        <h1>Робот <span>Костя</span></h1>
-        <p class="hero-desc">Порепетируйте с роботом Треплевым, сыграйте жестами и послушайте, как один звук меняется в трёх залах.</p>
-        <a class="hero-cta" href="./simulator.html">Поговорить с Костей</a>
-      </div>
-    </figure>
-    <section class="content" id="afisha"><div class="section-head"><h2>Афиша</h2></div><div class="itinerary upcoming"><article><h3>Следующий показ</h3><p data-next>Дату и время объявим здесь.</p><a class="section-cta notify-cta" href="https://robot-kostya-teatr.devotedsnipe8.chatgpt.site/notify">Узнать первым</a></article></div></section>
-    
-    <section class="content" id="scenes" aria-labelledby="scenes-title">
-      <div class="section-head">
-        <h2 id="scenes-title">В репетиционном зале</h2>
-        <p>Выберите, с чего начать. В каждом этюде Костя предложит вам следующий ход.</p>
-      </div>
-      <section id="chekhov" aria-label="Чехов на сцене">
-        <div><blockquote>«Около вашего дома была много раз и не решалась войти. Давайте сядем».</blockquote><p class="signature">А. П. Чехов · «Чайка» · Действие IV · Нина</p></div>
-        <div><p class="remark">Сколько длится пауза перед «давайте сядем»? Скажите эту фразу сразу или дайте Косте время что-нибудь вообразить.</p><div class="reader-links"><a href="./simulator.html?scene=chekhov">Сыграть Чехова</a><a href="./simulator.html?scene=text">Читать Чехова</a><a href="./simulator.html?scene=voice">Голос Кости</a><a href="./simulator.html?scene=stage">Фото и видео</a></div></div>
-      </section>
-      <div class="scenes">
-        <a class="scene" href="./simulator.html?scene=scene2">
-          <h3>Одна ромашка</h3>
-          <p>Костя пытается попасть цветком в вазу. Помогите ему закончить этюд.</p>
-          <span>Открыть этюд</span>
-        </a>
-        <a class="scene" href="./simulator.html?scene=halls">
-          <h3>Без слов</h3>
-          <p>Выберите жест и сравните акустику «Люмьер-Холла», Новой сцены и «Коллектора».</p>
-          <span>Открыть три зала</span>
-        </a>
-        <a class="scene" href="./simulator.html?scene=crew">
-          <h3>За кулисами</h3>
-          <p>Расспросите Костю о команде, репетициях и о том, как ему искали дублёра.</p>
-          <span>Начать разговор</span>
-        </a>
-      </div>
-    </section>
-    <section class="content history" id="history" aria-labelledby="history-title">
-      <div>
-        <h2 id="history-title">Как Костя вышел на сцену</h2>
-        <div class="history-copy">
-          <p>Промышленный манипулятор сыграл Константина Треплева в сценическом эксперименте по «Чайке». Первую версию показали на фестивале «Точка доступа» в 2021 году, а версию 2.0 — на Новой сцене Александринского театра.</p>
-          <p>В 2022 году «Робота Костю» номинировали на «Золотую маску» в категории «Эксперимент».</p>
-          <p class="in-page"><a href="#performance">Ход спектакля</a><a href="#playbill">Показы</a></p>
-        </div>
-        <dl class="credits">
-          <dt>Идея и режиссура</dt><dd>Иван Заславец</dd>
-          <dt>Режиссура и сценография</dt><dd>Ира Криворукова</dd>
-          <dt>Драматург</dt><dd>Ира Уманская</dd>
-          <dt>Оператор Кости</dt><dd>Данил Матвиенко</dd>
-          <dt>Продюсер</dt><dd>Анастасия Демакина</dd>
-          <dt>Перформер и помощник режиссёра</dt><dd>Константин Мошников</dd>
-        </dl>
-      </div>
-      <div>
-        <p class="lead">В архиве можно узнать, как Косте искали дублёра, как меняли Луну и почему удар по металлу в каждом зале звучал по-своему.</p>
-        <a class="section-cta" href="./simulator.html?view=archive">Открыть архив спектаклей</a>
-      </div>
-    </section>
-    <section class="content history" id="performance" aria-labelledby="score-title">
-      <div>
-        <h2 id="score-title">Ход спектакля</h2>
-        <div class="history-copy">
-          <p>Одиннадцать эпизодов по режиссёрской экспликации Ивана Заславца.</p>
-          <p class="lead">Что видно на Луне, когда Костя ударяет по металлу? Откуда берётся маленький театр и как он поднимается в воздух вместе с Ниной?</p>
-        </div>
-        <a class="section-cta" href="./simulator.html?scene=score">Спросить Костю о спектакле</a>
-      </div>
-      <div class="score">
-        <details open>
-          <summary><span>01</span>Пианино и Луна</summary>
-          <p>Костя ждёт Нину за пианино. Камера над клавишами передаёт каждое движение манипулятора на подвешенную над сценой четырёхметровую Луну. Костя ударяет по металлической пластине. На Луне вспыхивает случайная реплика из «Чайки».</p>
-        </details>
-        <details>
-          <summary><span>02–04</span>Театрик возвращается</summary>
-          <p>На тележке везут наспех сколоченный театр для пьесы Треплева. Костя разглядывает его и отворачивается. Пианино увозят, а театрик возвращается. На этот раз Костя его ломает.</p>
-        </details>
-        <details>
-          <summary><span>05–06</span>Стул для Чехова</summary>
-          <p>В комнате XIX века Косте прикрепляют цветок прямо к «лицу». Он никак не может попасть стеблем в вазу. В зеркале возникает Чехов. Он плачет. Костя пытается пододвинуть ему стул и роняет его. В глубине сцены снова виден маленький театр.</p>
-        </details>
-        <details>
-          <summary><span>07–09</span>Полёт Нины</summary>
-          <p>Перформеры закрепляют театрик на руке Кости. Из темноты выезжает светящаяся Нина. Её ставят на подмостки. С первыми словами монолога Костя поднимает всю сцену на несколько метров и плавно несёт к Луне. Нина проецирует изображения на стены, а на Луне одновременно идёт другой видеоряд.</p>
-        </details>
-        <details>
-          <summary><span>10</span>Чернила Тригорина</summary>
-          <p>Вспышки стробоскопа, дым, музыка. Появляется робот Писатель. Внезапно всё стихает. Тригорин выплёскивает чернила на бумагу. Лист падает. Ещё клякса, ещё один лист. Когда бумага разлетается по сцене, перформер вытирает чернила.</p>
-        </details>
-        <details>
-          <summary><span>11</span>Финал спектакля</summary>
-          <p>В глубине сцены едут друг за другом два Глазастика. Камера второго передаёт изображение на Луну. Теперь зритель смотрит на первого робота глазами его спутника. В режиссёрском замысле этот взгляд объединяет всех чеховских героев, чья любовь безответна.</p>
-        </details>
-      </div>
-    </section>
-    <section class="content" id="playbill">
-      <div class="section-head"><h2>Архив показов</h2><p>От первого выхода на «Точке доступа» до подземной галереи в Москве.</p></div>
-      <div class="itinerary"><article><p class="date dateline">15–16 июля 2021</p><h3>«Точка доступа»</h3><p>Санкт-Петербург, «Люмьер-Холл». Перед премьерой Иван Заславец рассказывает, как менялась роль Треплева на репетициях с промышленным манипулятором.</p></article><article><p class="date dateline">Октябрь 2021</p><h3>Возвращение в «Люмьер-Холл»</h3><p>«Театръ» анонсировал показы на 22–24 октября. Спектакль также вошёл в афиши Петербургского международного культурного форума и «Культура.РФ».</p></article><article><p class="date dateline">25–26 декабря 2021</p><h3>«Другая сцена»</h3><p>Санкт-Петербург, Новая сцена Александринского театра. В Большом репетиционном зале играют версию 2.0. Для неё команда делает новую Луну.</p></article><article><p class="date dateline">9–10 апреля 2022</p><h3>«Золотая Маска»</h3><p>Москва, галерея «Коллектор». Спектакль номинирован в категории «Эксперимент». Члены жюри обсуждают, к какому театру отнести игру роботов.</p></article></div>
-    </section>
-    
-    <section class="content history people-links"><h2>Создатели</h2><div><a href="./creators/ira/">Ира Криворукова</a><a href="./creators/ivan/">Иван Заславец</a><a class="more-link" href="./creators/#together">Совместные проекты</a></div></section><section class="content history" id="more"><div><h2>Публикации</h2><p class="about-edition">Рецензии, интервью, телесюжеты и исследования о роботе Треплеве в спектакле по «Чайке».</p><a class="section-cta" href="./press/">Читать публикации</a></div><ul class="sources"><li><a class="" href="https://ru.wikisource.org/wiki/Чайка_(Чехов)" rel="noopener noreferrer" target="_blank"><span class="source-title">«Чайка»</span><span class="source-type">Текст Чехова</span></a></li><li><a class="" href="https://www.instagram.com/robot.kostya/" rel="noopener noreferrer" target="_blank"><span class="source-title">@robot.kostya</span><span class="source-type">Instagram</span></a></li></ul></section>
-    
-  </main>
-  <footer class="frame foot">
-    <a href="./press/">Публикации</a><a href="./simulator.html?view=archive">Архив спектаклей</a>
-    <a href="https://kashtanka-artist.ru">Робот Каштанка</a>
-    <a href="https://robot-kostya-teatr.devotedsnipe8.chatgpt.site/admin" rel="nofollow">Редактор</a>
-  <a class="kit" href="./press-kit.pdf" target="_blank">Пресс-кит на английском · PDF</a><a class="privacy" href="https://robot-kostya-teatr.devotedsnipe8.chatgpt.site/privacy">Данные и условия</a><p class="site-credit">Разработка — <a href="https://orgculture.ru/" target="_blank" rel="noopener noreferrer">Организованная Культурность</a></p></footer>
-</body>
-</html>
+<html lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#191814" name="theme-color"/>
+
+<link href="./character-icon.webp" rel="icon" type="image/webp"/>
+<script src="./entry.js"></script>
+<link href="./landing.css?v=20261220-credit" rel="stylesheet"/><script defer="" src="./masthead.js?v=20261220-menu"></script><script defer="" src="./visits.js?v=1"></script>
+<link href="./edition.css" rel="stylesheet"/>
+
+
+
+
+
+
+
+
+
+
+
+<title>Робот Костя — спектакль по «Чайке» Чехова</title><meta name="description" content="Робот играет Треплева. Спектакль Ивана Заславца и Ирины Криворуковой. Роботы, команда, сцены и репетиция с Костей."><meta property="og:title" content="Робот Костя — спектакль по «Чайке» Чехова"><meta property="og:description" content="Робот играет Треплева. Спектакль Ивана Заславца и Ирины Криворуковой. Роботы, команда, сцены и репетиция с Костей."><meta property="og:image" content="https://robot-kostya.ru/rk-rose.jpg"><meta property="og:url" content="https://robot-kostya.ru/"><link rel="canonical" href="https://robot-kostya.ru/"><link rel="alternate" hreflang="ru" href="https://robot-kostya.ru/"><link rel="alternate" hreflang="en" href="https://robot-kostya.ru/en/"><link rel="stylesheet" href="/app/kostya.css"><script defer src="/app/kostya.js"></script></head><body id="top" class="kostya"><header class="frame masthead"><a class="brand" href="/"><svg aria-hidden="true" viewbox="0 0 42 42"><path d="M4 36h19M7 36l6-13m6 13-1-14M14 16l8-10m-2 14 6-9 8 7m-7-13 9 10M35 18v4l-4 3m4-3 4 3"></path><circle cx="16" cy="20" r="4"></circle><circle cx="25" cy="8" r="3"></circle><circle cx="35" cy="16" r="2"></circle></svg>Робот Костя</a><nav class="nav" aria-label="Меню"><a href="/creators/">Создатели</a><a href="/#history">О спектакле</a><a href="/#rehearse">Репетиция</a><a href="/press/">Пресса</a><a class="locale" hreflang="en" lang="en" href="/en/">EN</a></nav><a class="hero-cta talktop" href="/simulator.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6m4-10v14m4-18v22m4-17v12m4-9v6"/></svg>Поговорить с Костей</a></header><main><div class="rk-wrap"><svg aria-hidden="true" height="0" style="position:absolute;width:0;height:0" width="0">
+<defs>
+<symbol id="arrow" viewbox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"></path></symbol>
+<symbol id="out" viewbox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"></path></symbol>
+<symbol id="voice" viewbox="0 0 24 24"><path d="M4 9v6m4-10v14m4-17v20m4-16v12m4-9v6"></path></symbol>
+<filter id="grain"><feturbulence basefrequency=".64" numoctaves="3" stitchtiles="stitch" type="fractalNoise"></feturbulence><fecolormatrix type="saturate" values="0"></fecolormatrix></filter>
+</defs>
+</svg><div class="rk-hero">
+<div class="slide">
+<img alt="Робот Костя тянется с цветком к вазе перед зеркалом" class="on" src="/rk-rose.jpg"/>
+<img alt="По разные стороны пианино — человек в красной шапке и Костя" aria-hidden="true" src="/rk-piano.jpg"/>
+<img alt="Костя и человек под огромной Луной" aria-hidden="true" src="/rk-moon.jpg"/>
+</div>
+<div aria-label="Фотографии спектакля" class="pager" role="group">
+<button aria-label="Предыдущее фото" class="circle" id="prev"><svg aria-hidden="true" style="transform:rotate(180deg)"><use href="#arrow"></use></svg></button>
+<div aria-live="polite" class="counter">01 / 03</div>
+<button aria-label="Следующее фото" class="circle" id="next"><svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+<div class="credit">© Марина Изман<br/>24 октября 2021</div>
+</div>
+<div class="copy">
+<div class="over">Спектакль по «Чайке» <a href="/creators/chekhov/">А. П. Чехова</a></div>
+<h1>Робот <br/>Костя</h1>
+<p>Костя может поднять целый театр. Но как поставить в вазу один цветок?</p>
+<div class="by">Режиссёры<br/><a href="/creators/ivan/">Иван Заславец</a> и <a href="/creators/ira/">Ирина Криворукова</a></div>
+<div class="ctas"><a class="pill fill" href="#rehearse">Сыграть сцену <svg aria-hidden="true" style="transform:rotate(90deg)"><use href="#arrow"></use></svg></a><a class="jump" href="/rk-stage.mp4" id="promo"><svg aria-hidden="true" viewbox="0 0 24 24"><circle cx="12" cy="12" r="10"></circle><path d="m10 8 6 4-6 4Z" fill="currentColor" stroke="none"></path></svg>Промо · 0:15</a></div>
+</div>
+</div><div class="news" id="afisha"><p><svg aria-hidden="true" viewbox="0 0 32 32"><path d="M16 2v28M2 16h28M6 6l20 20M6 26 26 6"></path><circle cx="16" cy="16" r="9"></circle></svg>«Золотая Маска» · Номинация «Эксперимент» · 2022</p><span data-next=""></span><a class="jump notify-cta" href="https://robot-kostya-teatr.devotedsnipe8.chatgpt.site/notify" rel="noopener" target="_blank">Узнать о следующем показе <svg aria-hidden="true"><use href="#out"></use></svg></a></div><section id="cast">
+<div class="topline"><div><div class="over">Действующие лица</div><h2>На сцене</h2></div><p>Как летает Нина и чем пишет Тригорин? Выберите героя, чтобы заглянуть за кулисы его сцены.</p></div>
+<div class="cast">
+<div aria-label="Герои спектакля" class="roles" role="group">
+<button aria-pressed="true" class="role"><span>01</span>Костя<svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+<button aria-pressed="false" class="role"><span>02</span>Нина<svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+<button aria-pressed="false" class="role"><span>03</span>Тригорин<svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+<button aria-pressed="false" class="role"><span>04</span>Два Глазастика<svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+</div>
+<article aria-live="polite" class="story"><div class="over" id="number">Эпизоды 05–06 · Треплев</div><h3 id="scene">Цветок для Нины</h3><p id="body">Костя тянется к вазе. Кажется, ещё миллиметр — и стебель попадёт в горлышко. Снова мимо. На какой попытке вам захочется встать и помочь?</p><div class="story-actions"><a class="jump" href="/creators/kostya/" id="card">О роботе</a><a class="jump" href="/simulator.html?scene=scene2" id="act">Сыграть «Одну ромашку»</a></div></article>
+</div>
+<div class="credmore">Ещё в первом выпуске · <a href="/creators/crickets/">Крикеты</a>   /   <a href="/creators/gulls/">Чайки</a></div></section><section id="team" class="staff"><div><div class="over">Люди спектакля</div><h2>Команда</h2><a class="jump" href="/creators/">Все участники и оба состава →</a></div><dl class="staff-list"><div><dt>Автор пьесы «Чайка»</dt><dd><a href="/creators/chekhov/">Антон Чехов</a></dd></div><div><dt>Автор идеи и режиссёр</dt><dd><a href="/creators/ivan/">Иван Заславец</a></dd></div><div><dt>Режиссёр и художник-постановщик</dt><dd><a href="/creators/ira/">Ирина Криворукова</a></dd></div><div><dt>Драматург</dt><dd><a href="/creators/umanskaya/">Ира Уманская</a></dd></div><div><dt>Программист и оператор Кости</dt><dd><a href="/creators/matvienko/">Данил Матвиенко</a></dd></div><div><dt>Продюсер</dt><dd><a href="/creators/anastasia/">Анастасия Демакина</a></dd></div><div><dt>Перформер и помощник режиссёра</dt><dd><a href="/creators/konstantin/">Константин Мошников</a></dd></div></dl></section><section id="rehearse">
+<div class="topline"><div><div class="over">Репетиция со зрителем</div><h2>Пианино и Луна</h2></div><p>В спектакле Костя ударяет по металлической пластине. На четырёхметровой Луне вспыхивает случайная реплика из «Чайки».</p></div>
+<div class="studio">
+<div class="console">
+<div class="over">Эпизод 01 из 11</div><h3>Ваш выход</h3>
+<p>Выберите зал и ударьте по пластине. С каждым ударом на Луне меняется реплика. Слышите, как по-разному звучит эхо?</p>
+<div aria-label="Акустика зала" class="rooms" role="group"><button aria-pressed="true">Люмьер-Холл</button><button aria-pressed="false">Новая сцена</button><button aria-pressed="false">Коллектор</button></div>
+<div class="tools"><button class="pill fill" id="hit"><svg aria-hidden="true"><use href="#voice"></use></svg>Ударить по пластине</button><button aria-label="Звук" aria-pressed="true" class="circle" id="sound" title="Выключить звук"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3Z"></path><path class="audible" d="M16 8q4 4 0 8M19 5q7 7 0 14"></path><path class="silent" d="m16 9 6 6m0-6-6 6"></path></svg></button></div>
+<div class="micro" id="hint">Акустика залов воссоздана условно. Звук синтезируется на устройстве.</div><a class="jump micro" href="/simulator.html?scene=seagull" style="order:7;margin:16px auto 20px;color:var(--gold)">Открыть «Чайку» →</a>
+</div>
+<div class="sky"><div aria-atomic="true" aria-live="polite" class="disc"><blockquote>«Господа, начало!»</blockquote><span>Треплев · действие I</span></div></div>
+</div>
+</section></div><div class="frame rk-more"><section aria-labelledby="history-title" class="content history" id="history">
+<div>
+<h2 id="history-title">Как Костя вышел на сцену</h2>
+<div class="history-copy">
+<p>Промышленный манипулятор сыграл Константина Треплева в сценическом эксперименте по «Чайке». Первую версию показали на фестивале «Точка доступа» в 2021 году, а версию 2.0 — на Новой сцене Александринского театра.</p>
+<p>В 2022 году «Робота Костю» номинировали на «Золотую маску» в категории «Эксперимент».</p>
+<p class="in-page"><a href="#performance">Ход спектакля</a><a href="#playbill">Показы</a></p>
+</div>
+
+</div>
+<div>
+<p class="lead">В архиве можно узнать, как Косте искали дублёра, как меняли Луну и почему удар по металлу в каждом зале звучал по-своему.</p>
+<a class="section-cta" href="./simulator.html?view=archive">Открыть архив спектаклей</a>
+</div>
+</section><section aria-labelledby="scenes-title" class="content" id="scenes">
+<div class="section-head">
+<h2 id="scenes-title">В репетиционном зале</h2>
+<p><img alt="" class="rk-study" loading="lazy" src="/character.webp" style="width:58px;height:58px;object-fit:cover;border-radius:50%;margin:2px 14px 8px 0;float:left"/>Выберите, с чего начать. В каждом этюде Костя предложит вам следующий ход.</p>
+</div>
+<section aria-label="Чехов на сцене" id="chekhov">
+<div><blockquote>«Около вашего дома была много раз и не решалась войти. Давайте сядем».</blockquote><p class="signature">А. П. Чехов · «Чайка» · Действие IV · Нина</p></div>
+<div><p class="remark">Сколько длится пауза перед «давайте сядем»? Скажите эту фразу сразу или дайте Косте время что-нибудь вообразить.</p><div class="reader-links"><a href="/simulator.html?scene=library">Библиотека Чехова</a><a href="./simulator.html?scene=chekhov">Сыграть Чехова</a><a href="./simulator.html?scene=text">Читать Чехова</a><a href="./simulator.html?scene=voice">Голос Кости</a><a href="./simulator.html?scene=stage">Фото и видео</a></div></div>
+</section>
+<div class="scenes">
+<a class="scene" href="./simulator.html?scene=scene2">
+<h3>Одна ромашка</h3>
+<p>Костя пытается попасть цветком в вазу. Помогите ему закончить этюд.</p>
+<span>Открыть этюд</span>
+</a>
+<a class="scene" href="./simulator.html?scene=halls">
+<h3>Без слов</h3>
+<p>Выберите жест и сравните акустику «Люмьер-Холла», Новой сцены и «Коллектора».</p>
+<span>Открыть три зала</span>
+</a>
+<a class="scene" href="./simulator.html?scene=crew">
+<h3>За кулисами</h3>
+<p>Расспросите Костю о команде, репетициях и о том, как ему искали дублёра.</p>
+<span>Начать разговор</span>
+</a>
+</div>
+</section><section aria-labelledby="score-title" class="content history" id="performance">
+<div>
+<h2 id="score-title">Ход спектакля</h2>
+<div class="history-copy">
+<p>Одиннадцать эпизодов по режиссёрской экспликации Ивана Заславца.</p>
+<p class="lead">Что видно на Луне, когда Костя ударяет по металлу? Откуда берётся маленький театр и как он поднимается в воздух вместе с Ниной?</p>
+</div>
+<a class="section-cta" href="./simulator.html?scene=score">Спросить Костю о спектакле</a>
+</div>
+<div class="score">
+<details open="">
+<summary><span>01</span>Пианино и Луна</summary>
+<p>Костя ждёт Нину за пианино. Камера над клавишами передаёт каждое движение манипулятора на подвешенную над сценой четырёхметровую Луну. Костя ударяет по металлической пластине. На Луне вспыхивает случайная реплика из «Чайки».</p>
+</details>
+<details>
+<summary><span>02–04</span>Театрик возвращается</summary>
+<p>На тележке везут наспех сколоченный театр для пьесы Треплева. Костя разглядывает его и отворачивается. Пианино увозят, а театрик возвращается. На этот раз Костя его ломает.</p>
+</details>
+<details>
+<summary><span>05–06</span>Стул для Чехова</summary>
+<p>В комнате XIX века Косте прикрепляют цветок прямо к «лицу». Он никак не может попасть стеблем в вазу. В зеркале возникает Чехов. Он плачет. Костя пытается пододвинуть ему стул и роняет его. В глубине сцены снова виден маленький театр.</p>
+</details>
+<details>
+<summary><span>07–09</span>Полёт Нины</summary>
+<p>Перформеры закрепляют театрик на руке Кости. Из темноты выезжает светящаяся Нина. Её ставят на подмостки. С первыми словами монолога Костя поднимает всю сцену на несколько метров и плавно несёт к Луне. Нина проецирует изображения на стены, а на Луне одновременно идёт другой видеоряд.</p>
+</details>
+<details>
+<summary><span>10</span>Чернила Тригорина</summary>
+<p>Вспышки стробоскопа, дым, музыка. Появляется робот Писатель. Внезапно всё стихает. Тригорин выплёскивает чернила на бумагу. Лист падает. Ещё клякса, ещё один лист. Когда бумага разлетается по сцене, перформер вытирает чернила.</p>
+</details>
+<details>
+<summary><span>11</span>Финал спектакля</summary>
+<p>В глубине сцены едут друг за другом два Глазастика. Камера второго передаёт изображение на Луну. Теперь зритель смотрит на первого робота глазами его спутника. В режиссёрском замысле этот взгляд объединяет всех чеховских героев, чья любовь безответна.</p>
+</details>
+</div>
+</section><section class="content" id="playbill">
+<div class="section-head"><h2>Архив показов</h2><p>От первого выхода на «Точке доступа» до подземной галереи в Москве.</p></div>
+<div class="itinerary"><article><p class="date dateline">15–16 июля 2021</p><h3>«Точка доступа»</h3><p>Санкт-Петербург, «Люмьер-Холл». Перед премьерой Иван Заславец рассказывает, как менялась роль Треплева на репетициях с промышленным манипулятором.</p></article><article><p class="date dateline">Октябрь 2021</p><h3>Возвращение в «Люмьер-Холл»</h3><p>«Театръ» анонсировал показы на 22–24 октября. Спектакль также вошёл в афиши Петербургского международного культурного форума и «Культура.РФ».</p></article><article><p class="date dateline">25–26 декабря 2021</p><h3>«Другая сцена»</h3><p>Санкт-Петербург, Новая сцена Александринского театра. В Большом репетиционном зале играют версию 2.0. Для неё команда делает новую Луну.</p></article><article><p class="date dateline">9–10 апреля 2022</p><h3>«Золотая Маска»</h3><p>Москва, галерея «Коллектор». Спектакль номинирован в категории «Эксперимент». Члены жюри обсуждают, к какому театру отнести игру роботов.</p></article></div>
+</section><section class="content history" id="more"><div><h2>Публикации</h2><p class="about-edition">Рецензии, интервью, телесюжеты и исследования о роботе Треплеве в спектакле по «Чайке».</p><a class="section-cta" href="./press/">Читать публикации</a></div><ul class="sources"><li><a class="" href="https://ru.wikisource.org/wiki/Чайка_(Чехов)" rel="noopener noreferrer" target="_blank"><span class="source-title">«Чайка»</span><span class="source-type">Текст Чехова</span></a></li><li><a class="" href="https://www.instagram.com/robot.kostya/" rel="noopener noreferrer" target="_blank"><span class="source-title">@robot.kostya</span><span class="source-type">Instagram</span></a></li></ul></section></div></main><dialog id="main-dialog"><div><span>Робот Костя · 0:15</span><button aria-label="Закрыть">✕</button></div><video controls playsinline preload="none" poster="/rk-rose.jpg"></video></dialog><script type="application/json" id="stage-data">{"lines": [["Нужны новые формы.", "Треплев · действие I"], ["Даже звук ее шагов прекрасен...", "Треплев · действие I"], ["Разлюбить вас я не в силах, Нина.", "Треплев · действие IV"], ["Давайте сядем.", "Нина · действие IV"], ["Мое сердце полно вами.", "Нина · действие I"], ["Скоро начнется спектакль.", "Маша · действие I"], ["Вот тебе и театр.", "Треплев · действие I"], ["Мне хочется поговорить...", "Маша · действие I"], ["Счастливы?", "Тригорин · действие IV"], ["Без театра нельзя.", "Сорин · действие I"], ["Холодно, холодно, холодно.", "Нина · действие I"], ["Когда пишу, приятно.", "Тригорин · действие II"], ["Непокойна у меня душа.", "Аркадина · действие II"], ["Пора бы уж ей быть.", "Треплев · действие I"], ["Подавай занавес!", "Треплев · действие I"], ["А меня тянет сюда к озеру, как чайку...", "Нина · действие I"], ["Я начинаю.", "Треплев · действие I"], ["Как хорошо!", "Аркадина · действие I"]], "stories": [["Эпизоды 05–06 · Треплев", "Цветок для Нины", "Костя тянется к вазе. Кажется, ещё миллиметр — и стебель попадёт в горлышко. Снова мимо. На какой попытке вам захочется встать и помочь?", "Сыграть «Одну ромашку»", "/simulator.html?scene=scene2", "/creators/kostya/", "О роботе"], ["Эпизоды 07–09 · Нина Заречная", "Полёт Нины", "Нина начинает монолог. Костя поднимает её вместе с маленьким театром и медленно несёт к Луне. Изображения с проектора Нины скользят по стенам.", "Сыграть «Луну на двоих»", "/simulator.html?scene=scene1", "/creators/nina/", "О роботе"], ["Эпизод 10 · Писатель", "Чернила Тригорина", "На бумагу летят чернила, лист падает на пол. За ним второй, третий. Если поймать один из листов, какую строчку вы бы на нём оставили?", "Сыграть «Чернила»", "/simulator.html?scene=scene3", "/creators/trigorin/", "О роботе"], ["Эпизод 11 · Финал", "Чей это взгляд?", "Один Глазастик едет за другим. Его камера передаёт изображение на Луну. На мгновение весь зал видит первого глазами второго. В «Каштанке» Глазастик играет кота Фёдора Тимофеевича.", "Встретить в «Каштанке»", "https://kashtanka-artist.ru/creators/glazastik/", "/creators/glazastiki/", "О дуэте"]]}</script><footer class="frame foot">
+<a href="./press/">Публикации</a><a href="./simulator.html?view=archive">Архив спектаклей</a>
+<a href="https://kashtanka-artist.ru">Робот Каштанка</a>
+<a href="https://robot-kostya-teatr.devotedsnipe8.chatgpt.site/admin" rel="nofollow">Редактор</a>
+<a class="kit" href="./press-kit.pdf" target="_blank">Пресс-кит на английском · PDF</a><a class="privacy" href="https://robot-kostya-teatr.devotedsnipe8.chatgpt.site/privacy">Данные и условия</a><p class="site-credit">Разработка — <a href="https://orgculture.ru/" rel="noopener noreferrer" target="_blank">Организованная Культурность</a></p></footer></body></html>
