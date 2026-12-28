@@ -1,0 +1,18 @@
+---
+layout: null
+permalink: /.well-known/assetlinks.json
+---
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "ru.robotkostya.web",
+      "sha256_cert_fingerprints": [
+        "BD:79:18:1F:8F:A4:84:13:0B:EC:9F:F4:20:C8:E8:4D:4D:19:84:B3:54:21:50:C1:79:F0:28:B4:01:9D:31:16"
+      ]
+    }
+  }
+]
