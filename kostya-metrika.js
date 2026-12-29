@@ -23,45 +23,80 @@
   }
   if (location.origin !== site || (!chat && !policy && !regular) || inApp()) return;
 
-  function readChoice() {
+  function readConsent() {
     try {
       const record = JSON.parse(localStorage.getItem(key));
-      if (record && Number.isFinite(record.until) && record.until > Date.now() && ['yes', 'no'].includes(record.choice)) return record.choice;
+      if (record && Number.isFinite(record.until) && record.until > Date.now() && ['yes', 'no'].includes(record.choice)) return record;
     } catch { /* Analytics stays off if the browser denies storage. */ }
-    return '';
+    return null;
   }
+  const readChoice = () => readConsent()?.choice || '';
   const protectedBrowser = () => navigator.globalPrivacyControl || navigator.doNotTrack === '1' || window.doNotTrack === '1';
   const allowed = () => !policy && !inApp() && !protectedBrowser() && readChoice() === 'yes';
   let started = false;
   let frame = null;
-  let counterWindow = null;
+  let port = null;
   let waiting = [];
-  let teamObserved, teamTimer;
+  let expiryTimer, teamObserved, teamTimer;
   const seen = new Set();
+  const chatGoals = new Set(['chat_start', 'ticket_notify', 'team_view']);
 
   function goal(name) {
-    if (!started || !allowed()) return;
+    if (!started || !allowed() || (chat && !chatGoals.has(name))) return;
     if (name !== 'ticket_notify') {
       if (seen.has(name)) return;
       seen.add(name);
     }
-    if (!counterWindow) {
+    if (!chat) {
+      window.ym(id, 'reachGoal', name);
+    } else if (port) {
+      port.postMessage(name);
+    } else if (waiting.length < 32) {
       waiting.push(name);
-      return;
     }
-    counterWindow.ym(id, 'reachGoal', name);
   }
 
-  function install(w) {
-    if (!started || !allowed()) return;
-    const url = site + path;
-    const confirmHit = () => {
-      if (started && allowed()) {
-        const check = panel.querySelector('[data-delivery]');
-        check.textContent = translate('Просмотр учтён Метрикой.','Page view sent to Metrica.');
-        check.hidden = false;
-      }
+  function confirmHit() {
+    if (started && allowed()) {
+      const check = panel.querySelector('[data-delivery]');
+      check.textContent = translate('Просмотр учтён Метрикой.','Page view sent to Metrica.');
+      check.hidden = false;
+    }
+  }
+
+  // A sandboxed frame has an opaque origin. Bind its one-time offer to
+  // this exact window and keep all further traffic on the transferred port.
+  function connect(event) {
+    if (!event.isTrusted || !frame || !frame.isConnected || port ||
+        event.source !== frame.contentWindow || event.origin !== 'null' ||
+        event.data !== 'kostya:metrics-ready:v2' || event.ports.length !== 1 ||
+        !started || !allowed()) return;
+    window.removeEventListener('message', connect);
+    const channel = port = event.ports[0];
+    channel.onmessage = e => {
+      if (channel === port && e.data === 'hit') confirmHit();
     };
+    channel.postMessage(path === '/simulator-en.html' ? 'en' : 'ru');
+    for (const name of waiting) channel.postMessage(name);
+    waiting = [];
+  }
+
+  function installChat() {
+    frame = document.createElement('iframe');
+    frame.hidden = true;
+    frame.setAttribute('aria-hidden', 'true');
+    frame.tabIndex = -1;
+    frame.setAttribute('sandbox', 'allow-scripts');
+    frame.setAttribute('allow', "microphone 'none'; camera 'none'; geolocation 'none'");
+    frame.referrerPolicy = 'no-referrer';
+    frame.src = '/metrika-frame.html';
+    window.addEventListener('message', connect);
+    document.body.append(frame);
+  }
+
+  function installPage() {
+    if (chat || !started || !allowed()) return;
+    const url = site + path;
     let source = '';
     try {
       const ref = new URL(document.referrer);
@@ -69,50 +104,36 @@
     } catch { /* Direct visit */ }
 
     // No query strings, URL fragments, form data, visitor IDs or chat content.
-    const tag = w.document.createElement('script');
+    const tag = document.createElement('script');
     tag.async = true;
     tag.referrerPolicy = 'no-referrer';
     tag.src = 'https://mc.yandex.ru/metrika/tag.js?id=' + id;
-    w.ym = w.ym || function () { (w.ym.a = w.ym.a || []).push(arguments); };
-    w.ym.l = Date.now();
-    w.ym(id, 'init', {
+    window.ym = window.ym || function () { (window.ym.a = window.ym.a || []).push(arguments); };
+    window.ym.l = Date.now();
+    window.ym(id, 'init', {
       ssr: true, url, referrer: source, defer: true, webvisor: false, clickmap: false,
       trackLinks: false, trackHash: false, ecommerce: false, disableYtm: true,
       sendTitle: false, accurateTrackBounce: true
     });
-    w.ym(id, 'hit', url, {title: chat ? translate('Репетиция с Костей','Rehearse with Kostya') : document.title, referer: source, callback: confirmHit});
-    counterWindow = w;
-    for (const name of waiting) w.ym(id, 'reachGoal', name);
-    waiting = [];
-    w.document.head.append(tag);
+    window.ym(id, 'hit', url, {title: document.title, referer: source, callback: confirmHit});
+    document.head.append(tag);
+  }
+
+  function checkExpiry() {
+    clearTimeout(expiryTimer);
+    const record = readConsent();
+    if (!started) return;
+    if (!record || !allowed()) { stop(); return; }
+    expiryTimer = setTimeout(checkExpiry, Math.min(record.until - Date.now(), 86400000));
   }
 
   function start() {
     if (started || !allowed() || document.visibilityState !== 'visible') return;
     started = true;
-    const until = JSON.parse(localStorage.getItem(key)).until;
-    const checkExpiry = () => {
-      if (!started) return;
-      if (!allowed()) {stop();return}
-      if (until > Date.now()) setTimeout(checkExpiry,Math.min(until-Date.now()+100,86400000));
-    };
     checkExpiry();
-    if (chat) {
-      // Keep the third-party library out of the document containing messages.
-      frame = document.createElement('iframe');
-      frame.hidden = true;
-      frame.setAttribute('aria-hidden', 'true');
-      frame.tabIndex = -1;
-      frame.referrerPolicy = 'no-referrer';
-      frame.src = '/metrika-frame.html';
-      frame.addEventListener('load', () => {
-        if (!frame || !allowed() || !frame.contentDocument?.querySelector('meta[name="kostya-frame"]')) return;
-        install(frame.contentWindow);
-      }, {once: true});
-      document.body.append(frame);
-    } else {
-      install(window);
-    }
+    if (!started) return;
+    if (chat) installChat();
+    else installPage();
 
     if (path.includes('/creators/') || location.hash === '#team') goal('team_view');
     const team = document.getElementById('team');
@@ -133,12 +154,16 @@
     panel.querySelector('[data-delivery]').hidden=true;
     clearTimeout(teamTimer);
     teamObserved?.disconnect();
-    if (counterWindow) {
-      counterWindow['disableYaCounter' + id] = true;
-      if (Array.isArray(counterWindow.ym?.a)) counterWindow.ym.a.length = 0;
+    clearTimeout(expiryTimer);
+    window.removeEventListener('message', connect);
+    if (!chat) {
+      window['disableYaCounter' + id] = true;
+      if (Array.isArray(window.ym?.a)) window.ym.a.length = 0;
     }
+    for (const name of waiting) seen.delete(name);
     waiting = [];
-    counterWindow = null;
+    port?.close();
+    port = null;
     frame?.remove();
     frame = null;
     // Unload a running top-level tag. The conversation never needs to be reloaded.
@@ -239,7 +264,8 @@
   });
   function sync() {
     if (inApp() || protectedBrowser() || (!panel.open && readChoice())) panel.close();
-    if (allowed()) start();
+    if (started && allowed()) checkExpiry();
+    else if (allowed()) start();
     else stop();
   }
   window.addEventListener('storage', e => { if (e.key === key || !e.key) {panel.close();sync()} });

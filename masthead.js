@@ -122,7 +122,7 @@ function applyEditionText(data){
       years.add(year);
       return card;
     });
-    const select=one('#year'),selected=select.value;
+    const select=one('#year'),selected=select.value||new URLSearchParams(location.search).get('year');
     select.replaceChildren(select.options[0],...[...years].map(y=>new Option(y,y)));
     if(years.has(selected))select.value=selected;
     list.replaceChildren(...articles);
@@ -139,18 +139,7 @@ function applyEditionText(data){
  applyEditionText(data);
  if(list){
   updatePress(data.press);
-  const root=one('form.tools')||one('.tools'),inputs=root.cloneNode(true);
-  root.replaceWith(inputs);
-  const q=one('#q'),kind=one('#kind'),year=one('#year');
-  const apply=()=>{
-   const words=q.value.toLowerCase().trim().split(/\s+/);let n=0;
-   for(const card of list.children){
-    card.hidden=!!((kind.value&&card.dataset.kind!==kind.value)||(year.value&&card.dataset.year!==year.value)||!words.every(w=>card.textContent.toLowerCase().includes(w)));
-    if(!card.hidden)n++;
-   }
-   one('#matches').textContent=(en?'Found · ':'Найдено · ')+n;one('#empty').hidden=!!n;
-  };
-  inputs.onsubmit=e=>e.preventDefault();inputs.oninput=apply;inputs.onreset=()=>setTimeout(apply);apply();
+  // press.js keeps filters, language and bookmarks on press:updated.
  }
  if(!historyList)return;
  historyList.replaceChildren(...data.events.filter(r=>!r.upcoming).map(show));
